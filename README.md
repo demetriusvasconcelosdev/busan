@@ -15,3 +15,13 @@ Page content stays in the document. Styles and bundled images are served from as
 ## Verification
 
 Open the page through the local server and check the layout at desktop and mobile widths.
+
+<!-- fluxo -->
+## Fluxo da aplicação
+
+O roteiro começa no templo de Yonggungsa e segue pelo litoral. A página organiza as paradas por período do dia.
+
+**1. Roteiro de um dia em Busan**
+
+![Roteiro de um dia em Busan](docs/fluxo/1.png)
+<!-- /fluxo -->
