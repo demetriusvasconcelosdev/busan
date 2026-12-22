@@ -24,4 +24,8 @@ O roteiro começa no templo de Yonggungsa e segue pelo litoral. A página organi
 **1. Roteiro de um dia em Busan**
 
 ![Roteiro de um dia em Busan](docs/fluxo/1.png)
+
+**2. Visualização em tela de celular**
+
+<img src="docs/fluxo/2.png" width="390" alt="Visualização em tela de celular">
 <!-- /fluxo -->
